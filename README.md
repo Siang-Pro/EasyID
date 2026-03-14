@@ -2,7 +2,7 @@
 
 輕鬆取得 **LINE** 與 **Telegram** 的使用者及群組 Chat ID，無需複雜設定。
 
-[![Demo](https://img.shields.io/badge/demo-線上演示-00c853?style=flat-square)](https://easy-id.siang.pro/)
+[![Demo](https://img.shields.io/badge/demo-線上演示-00c853?style=flat-square)](https://tools.siang.pro/EasyID/)
 [![License](https://img.shields.io/badge/license-禁止商用-red?style=flat-square)](LICENSE)
 
 ---
@@ -19,7 +19,7 @@
 
 ## 線上演示
 
-**https://easy-id.siang.pro/**
+**https://tools.siang.pro/EasyID/**
 
 ---
 
